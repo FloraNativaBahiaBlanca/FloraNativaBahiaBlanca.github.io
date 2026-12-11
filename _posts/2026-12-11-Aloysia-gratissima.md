@@ -34,7 +34,6 @@ image: assets/images/Portadas/AloysiaG.webp
 🏺 **Usos y aplicaciones**: *Aloysia gratissima* var. *gratissima* es una especie con amplio uso medicinal tradicional. Según Barboza et al. (2009), se utilizan sus partes aéreas, hojas, flores y tallos para tratar trastornos digestivos (dolor de estómago), afecciones cardiovasculares (várices, hipotensión y como cardiotónico) y molestias ginecológicas (dolores menstruales). El aceite esencial de sus partes aéreas, rico en monoterpenos y sesquiterpenos (como limoneno, linalol, tujonas y cariofileno), ha mostrado actividad antimicrobiana, virucida y nematicida, mientras que la hoja seca presentó actividad antimalárica. Además, se han aislado de la especie triterpenoides, flavonoides y feniletanoides.
 Además de sus propiedades medicinales, se le atribuyen usos como planta tintórea, ornamental y melífera. También resulta útil para proyectos de restauración y se recomienda para la formación de cercos verdes debido a su abundante ramificación desde la base.
 
-```html
 <div style="background: #fef3eb; border-left: 4px solid #ee751e; padding: 12px 16px; border-radius: 4px;">
     <p><strong>🔎 Otras especies aromáticas del género <em>Aloysia</em></strong></p>
     <p>
@@ -73,7 +72,6 @@ Además de sus propiedades medicinales, se le atribuyen usos como planta tintór
         </li>
     </ul>
 </div>
-```
 
  {% include image-gallery.html folder="/assets/images/Aloysia-gratissima" %}
 
