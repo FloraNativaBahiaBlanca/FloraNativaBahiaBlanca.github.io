@@ -9,7 +9,18 @@ categories: [Flora, Malvaceae]
 image: assets/images/Portadas/ModiolastrumA.webp
 ---
 
-***
+<div style="
+    background-color: #FDECEC;
+    color: #8B1E1E;
+    border: 1px solid #F5C6C6;
+    padding: 12px 15px;
+    border-radius: 4px;
+    margin: 15px 0;
+">
+    ⚠️ <strong>En Peligro:</strong> Por su reducida distribución ha sido catalogada en peligro crítico en la provincia de Buenos Aires (Delucchi, 2006) y en la categoría de amenaza 5 de la lista PlanEAr (2008).
+</div>
+
+------
 
 **Tipo:** Herbácea perenne rastrera
 
@@ -27,11 +38,25 @@ image: assets/images/Portadas/ModiolastrumA.webp
 
 🌸 **Floración y fructificación**: Florece en primavera.
 
-🌎 **Distribución**: Crece exclusivamente en el sur de la provincia de Buenos Aires, en los alrededores de Bahía Blanca. En la ciudad es posible encontrarla creciendo espontánea en canteros y espacios verdes. Por su reducida distribución ha sido catalogada en peligro crítico en la provincia de Buenos Aires (Delucchi, 2006) y en la categoría de amenaza 5 de la lista PlanEAr (2008).
+🌎 **Distribución**: Crece exclusivamente en el sur de la provincia de Buenos Aires, en los alrededores de Bahía Blanca. En la ciudad es posible encontrarla creciendo espontánea en canteros y espacios verdes.
 
 🏺 **Usos y aplicaciones**: Especie endémica con gran potencial como cubresuelos.
 
-👀 **¡Una curiosidad!** Es una de las especies emblemáticas del partido de Bahía Blanca protegidas por ordenanza 22.338.
+<div style="
+    background-color: #edf9ee;
+    border-left: 4px solid #68d070;
+    padding: 12px 16px;
+    border-radius: 4px;
+    margin: 15px 0;
+">
+    <p><strong>👀 ¡Una curiosidad!</strong></p>
+    <p>
+        Es una de las especies emblemáticas del partido de Bahía Blanca protegidas por
+        <a href="https://www.bahia.gob.ar/decretosyresoluciones/ordenanza/22338/"
+           target="_blank"
+           rel="noopener noreferrer">ordenanza 22.338</a>.
+    </p>
+</div>
 
  {% include image-gallery.html folder="/assets/images/Modiolastrum-australe" %}
 
